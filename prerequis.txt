@@ -1,0 +1,21 @@
+# Traitement des données
+pandas
+numpy
+
+# Visualisation et cartographie
+folium
+pydeck
+matplotlib
+seaborn
+plotly
+
+# Machine Learning et analyse
+scikit-learn
+scipy
+
+# Application web / Dashboard (si tu veux le rendre interactif)
+streamlit
+
+# Optionnel : affichage avancé ou géolocalisation
+geopandas
+requests
